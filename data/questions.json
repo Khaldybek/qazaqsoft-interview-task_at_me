@@ -7,19 +7,71 @@
       "id": "q1",
       "text": "Какой тег HTML используется для самого крупного заголовка?",
       "options": ["<title>", "<h6>", "<h1>", "<header>"],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "topic": "HTML"
     },
     {
       "id": "q2",
       "text": "Как в CSS задать цвет текста?",
       "options": ["font-color", "text-color", "color", "font.fill"],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "topic": "CSS"
     },
     {
       "id": "q3",
       "text": "Какой метод используется для HTTP-запроса в браузере (без библиотек)?",
       "options": ["axios()", "request()", "fetch()", "$.ajax()"],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "topic": "JavaScript"
+    },
+    {
+      "id": "q4",
+      "text": "Что означает CSS свойство 'box-sizing: border-box'?",
+      "options": ["Размер элемента включает padding и border", "Размер элемента не включает margin", "Размер элемента включает только content", "Размер элемента включает все отступы"],
+      "correctIndex": 0,
+      "topic": "CSS"
+    },
+    {
+      "id": "q5",
+      "text": "Как объявить переменную в JavaScript (ES6+)?",
+      "options": ["var x = 5", "let x = 5", "const x = 5", "Все варианты верны"],
+      "correctIndex": 3,
+      "topic": "JavaScript"
+    },
+    {
+      "id": "q6",
+      "text": "Какой CSS селектор имеет наивысший приоритет?",
+      "options": ["class", "id", "tag", "!important"],
+      "correctIndex": 3,
+      "topic": "CSS"
+    },
+    {
+      "id": "q7",
+      "text": "Что такое DOM в веб-разработке?",
+      "options": ["Document Object Model", "Data Object Model", "Document Oriented Model", "Dynamic Object Model"],
+      "correctIndex": 0,
+      "topic": "JavaScript"
+    },
+    {
+      "id": "q8",
+      "text": "Как создать массив в JavaScript?",
+      "options": ["array()", "new Array()", "[]", "Все варианты верны"],
+      "correctIndex": 3,
+      "topic": "JavaScript"
+    },
+    {
+      "id": "q9",
+      "text": "Что означает HTTP статус 404?",
+      "options": ["OK", "Not Found", "Server Error", "Forbidden"],
+      "correctIndex": 1,
+      "topic": "HTTP"
+    },
+    {
+      "id": "q10",
+      "text": "Как подключить CSS к HTML документу?",
+      "options": ["<style>", "<link>", "<css>", "Все варианты верны"],
+      "correctIndex": 3,
+      "topic": "HTML"
     }
   ]
 }
